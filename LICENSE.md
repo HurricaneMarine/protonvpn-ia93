@@ -1,4 +1,4 @@
-
+Get the ultimate ProtonVPN addon with vip ProtonVPN Addon | dynamic-IP + tracker-blocker. Featuring dynamic-IP and tracker-blocker, it's the best choice for secure and private
 
 
 
